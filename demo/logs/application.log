@@ -1,0 +1,33 @@
+2025-09-08T17:01:22.687+05:30  INFO 22888 --- [demo] [restartedMain] com.example.demo.DemoApplication         : Starting DemoApplication using Java 17.0.12 with PID 22888 (D:\STS\Basic\demo\target\classes started by Sandip in D:\STS\Basic\demo)
+2025-09-08T17:01:22.689+05:30  INFO 22888 --- [demo] [restartedMain] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-08T17:01:22.724+05:30  INFO 22888 --- [demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-08T17:01:22.724+05:30  INFO 22888 --- [demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-08T17:01:23.273+05:30  INFO 22888 --- [demo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-08T17:01:23.283+05:30  INFO 22888 --- [demo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-08T17:01:23.284+05:30  INFO 22888 --- [demo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-08T17:01:23.312+05:30  INFO 22888 --- [demo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-08T17:01:23.312+05:30  INFO 22888 --- [demo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 588 ms
+2025-09-08T17:01:23.381+05:30  INFO 22888 --- [demo] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-09-08T17:01:23.540+05:30  INFO 22888 --- [demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-08T17:01:23.563+05:30  INFO 22888 --- [demo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-08T17:01:23.570+05:30  INFO 22888 --- [demo] [restartedMain] com.example.demo.DemoApplication         : Started DemoApplication in 1.2 seconds (process running for 1.447)
+2025-09-08T17:29:07.688+05:30  INFO 20928 --- [demo] [restartedMain] com.example.demo.DemoApplication         : Starting DemoApplication using Java 17.0.12 with PID 20928 (D:\STS\Basic\demo\target\classes started by Sandip in D:\STS\Basic\demo)
+2025-09-08T17:29:07.694+05:30  INFO 20928 --- [demo] [restartedMain] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-08T17:29:07.730+05:30  INFO 20928 --- [demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-08T17:29:07.731+05:30  INFO 20928 --- [demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-08T17:29:08.283+05:30  INFO 20928 --- [demo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-08T17:29:08.293+05:30  INFO 20928 --- [demo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-08T17:29:08.293+05:30  INFO 20928 --- [demo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-08T17:29:08.322+05:30  INFO 20928 --- [demo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-08T17:29:08.323+05:30  INFO 20928 --- [demo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 592 ms
+2025-09-08T17:29:08.397+05:30  INFO 20928 --- [demo] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-09-08T17:29:08.555+05:30  INFO 20928 --- [demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-08T17:29:08.577+05:30  INFO 20928 --- [demo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-08T17:29:08.584+05:30  INFO 20928 --- [demo] [restartedMain] com.example.demo.DemoApplication         : Started DemoApplication in 1.216 seconds (process running for 1.458)
+2025-09-08T17:29:46.951+05:30  INFO 20928 --- [demo] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-08T17:29:46.952+05:30  INFO 20928 --- [demo] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-08T17:29:46.953+05:30  INFO 20928 --- [demo] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-08T23:37:11.147+05:30  INFO 22952 --- [demo] [main] com.example.demo.DemoApplicationTests    : Starting DemoApplicationTests using Java 17.0.12 with PID 22952 (started by Sandip in D:\STS\Basic\demo)
+2025-09-08T23:37:11.149+05:30  INFO 22952 --- [demo] [main] com.example.demo.DemoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-09-08T23:37:12.378+05:30  INFO 22952 --- [demo] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-09-08T23:37:12.859+05:30  INFO 22952 --- [demo] [main] com.example.demo.DemoApplicationTests    : Started DemoApplicationTests in 2.2 seconds (process running for 3.627)
